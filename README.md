@@ -1,4 +1,5 @@
 # AI-Based Tumor Detection from Medical Images
+[screen-capture (8).webm](https://github.com/user-attachments/assets/b676e330-8d1e-4bc1-858e-c511f86b410d)
 
 ## Project Overview
 This educational medical AI project detects tumor and no-tumor cases from MRI images using a simple CNN model and a professional Streamlit dashboard.
