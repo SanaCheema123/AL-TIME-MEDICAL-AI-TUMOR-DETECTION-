@@ -1,0 +1,8 @@
+Date_Time,Patient_ID,Image_File,Prediction,Confidence,Risk_Level,Recommendation
+2026-06-16 12:40:46,CASE-001,Y1.jpg,Tumor Detected,80.65,Medium,Repeat imaging review and consult a medical imaging specialist.
+2026-06-16 12:40:48,CASE-001,Y1.jpg,Tumor Detected,80.65,Medium,Repeat imaging review and consult a medical imaging specialist.
+2026-06-16 12:41:23,CASE-001,Y9.jpg,No Tumor Detected,85.5,Low,Continue routine clinical monitoring if symptoms persist.
+2026-06-16 13:08:44,CASE-001,Y13.jpg,Tumor Detected,98.66,High,Consult a radiologist or neurologist for clinical confirmation.
+2026-06-16 13:10:57,CASE-001,Y13.jpg,Tumor Detected,98.66,High,Consult a radiologist or neurologist for clinical confirmation.
+2026-06-16 13:11:35,CASE-001,Y17.jpg,Tumor Detected,95.31,High,Consult a radiologist or neurologist for clinical confirmation.
+2026-06-16 13:26:02,CASE-001,Y13.jpg,Tumor Detected,98.66,High,Consult a radiologist or neurologist for clinical confirmation.
